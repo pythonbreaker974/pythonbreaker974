@@ -64,13 +64,15 @@ Sports venue booking platform for Qatar
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Activity
 
 <div align="center">
   
-  ![Stats](https://github-readme-stats.vercel.app/api?username=pythonbreaker974&show_icons=true&theme=radical)
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pythonbreaker974&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&icon_color=bf91f3&text_color=38bdae)
   
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pythonbreaker974&layout=compact&theme=radical)
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pythonbreaker974&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd)
+  
+  ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=pythonbreaker974&theme=tokyonight&hide_border=true&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=bf91f3)
   
 </div>
 
