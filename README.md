@@ -23,7 +23,7 @@ I'm a developer passionate about building products that solve real problems. Cur
 - 📚 Sharing what I learn
 - 💡 Turning ideas into products
 
-**Philosophy:** _"استمر في البحث والتطوير والبناء"_ (Keep researching, developing, and building)
+**Philosophy:** Keep researching, developing, and building
 
 ---
 
