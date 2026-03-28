@@ -68,11 +68,11 @@ Sports venue booking platform for Qatar
 
 <div align="center">
   
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pythonbreaker974&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&icon_color=bf91f3&text_color=38bdae)
+  ![Contribution Streak](https://github-readme-streak-stats.herokuapp.com/?user=pythonbreaker974&theme=tokyonight&hide_border=true&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=bf91f3)
   
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pythonbreaker974&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd)
+  **2 Total Contributions** • **Current Streak: 0 days** • **Longest Streak: 1 day**
   
-  ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=pythonbreaker974&theme=tokyonight&hide_border=true&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=bf91f3)
+  ![Profile Views](https://komarev.com/ghpvc/?username=pythonbreaker974&color=70a5fd&style=flat-square&label=Profile+Views)
   
 </div>
 
