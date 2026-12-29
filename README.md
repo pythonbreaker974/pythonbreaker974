@@ -1,21 +1,21 @@
-<img align="right" src="./assets/ahmed.png" width="92" height="92" alt="Ahmed’s falcon monogram">
+<div align="center">
+  <img src="./assets/ahmed.png" width="88" height="88" alt="Ahmed · أحمد">
+  <h1>Ahmed &nbsp;·&nbsp; أحمد</h1>
+  <p>Mobile app developer in Qatar &nbsp;·&nbsp; <span dir="rtl" lang="ar">مطوّر تطبيقات في قطر</span></p>
+</div>
 
-# Ahmed
+## My three apps &nbsp;·&nbsp; تطبيقاتي الثلاثة
 
-**Mobile developer · Qatar**
+| App | English | <span dir="rtl" lang="ar">العربية</span> |
+| --- | --- | ---: |
+| **Alghaz** | An Arabic word game where you solve clues by arranging letters. | <span dir="rtl" lang="ar"><strong>ألغاز</strong> — لعبة كلمات عربية ترتّب فيها الحروف للوصول إلى حلّ كل لغز.</span> |
+| **Luna** | Short activities that help children learn English letters, sounds and words. | <span dir="rtl" lang="ar"><strong>لونا</strong> — أنشطة قصيرة تساعد الأطفال على تعلّم حروف اللغة الإنجليزية وأصواتها وكلماتها.</span> |
+| **MedAdmin** | A medication tracker for checking a schedule, setting reminders and logging doses. | <span dir="rtl" lang="ar"><strong>ميد أدمن</strong> — تطبيق لمتابعة مواعيد الأدوية وضبط التذكيرات وتسجيل الجرعات.</span> |
 
-I build mobile apps and games. Two details I pay close attention to are how a screen reads in Arabic and how much you can do with one thumb.
+## How I build &nbsp;·&nbsp; كيف أعمل
 
-## Featured project
+I work with **Codex and Claude** to research improvements, build prototypes and test changes. I focus on the details people notice on a phone. Does the Arabic layout still work with larger text? Is the next step easy to find? Is the reminder clear at a glance?
 
-### [Shape Survivor](https://github.com/pythonbreaker974/shape-survivor-defense)
+<p dir="rtl" lang="ar">أعمل مع <strong>كودكس وكلود</strong> للبحث عن تحسينات وتجربة الأفكار واختبار التغييرات. أهتم بالتفاصيل التي يلاحظها المستخدم على هاتفه. هل تظلّ الواجهة العربية واضحة عند تكبير الخط؟ هل يسهل العثور على الخطوة التالية؟ وهل يمكن فهم التذكير من نظرة واحدة؟</p>
 
-An offline survival game for iOS. Steer through an arena, choose upgrades and take on bosses. Switch controls between your left and right thumb, then play through missions and earn achievements without a connection.
-
-**JavaScript · HTML Canvas · Capacitor**
-
-## How I work
-
-- **Interface design** — I start with small screens, larger text and right-to-left layouts.
-- **Development** — I use Flutter and Dart for mobile apps, TypeScript and Firebase for connected features, and Python for tooling.
-- **Testing** — I turn repeatable bugs into regression tests and check how the interface behaves offline.
+<div align="center"><strong>Flutter &nbsp;·&nbsp; Dart &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Capacitor</strong></div>
