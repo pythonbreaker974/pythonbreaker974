@@ -4,22 +4,18 @@
 
 **Mobile developer · Qatar**
 
-I build apps and games for phones. Two details I care about are how a screen reads in Arabic and how much you can do with one thumb.
+I build mobile apps and games. Two details I pay close attention to are how a screen reads in Arabic and how much you can do with one thumb.
 
-## Selected work
-
-### [Dawri · دوري](https://dawri.online/)
-
-A sports venue booking platform for Qatar. Players can find a venue and book a time to play. Building Dawri across 11 languages made me pay close attention to how the same booking flow works from right to left.
-
-**Flutter · Firebase · Cloud Functions**
+## Featured project
 
 ### [Shape Survivor](https://github.com/pythonbreaker974/shape-survivor-defense)
 
-An offline survival game for iOS. Players steer through an arena, choose upgrades and take on bosses. The controls switch between the left and right thumb, and missions and achievements work without a connection.
+An offline survival game for iOS. Steer through an arena, choose upgrades and take on bosses. Switch controls between your left and right thumb, then play through missions and earn achievements without a connection.
 
 **JavaScript · HTML Canvas · Capacitor**
 
----
+## How I work
 
-[Visit Dawri](https://dawri.online/) &nbsp; · &nbsp; [Get in touch](mailto:admin@dawri.online)
+- **Interface design** — I start with small screens, larger text and right-to-left layouts.
+- **Development** — I use Flutter and Dart for mobile apps, TypeScript and Firebase for connected features, and Python for tooling.
+- **Testing** — I turn repeatable bugs into regression tests and check how the interface behaves offline.
