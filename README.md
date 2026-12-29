@@ -1,21 +1,14 @@
 <div align="center">
-  <img src="./assets/ahmed.png" width="88" height="88" alt="Ahmed's falcon monogram">
-  <h1>Ahmed</h1>
-  <p><strong>Mobile app developer in Qatar</strong></p>
+  <img src="./assets/ahmed.png" width="88" height="88" alt="Falcon monogram">
+  <h1>Just a vibe coder building apps for fun</h1>
 </div>
 
-I build mobile apps for iOS and Android. I work on Arabic and English interfaces, from the way a word puzzle reads right to left to the way a reminder fits on a small screen.
+I like turning small ideas into apps. Sometimes it’s a word puzzle, sometimes it’s a way to practice English, and sometimes it’s a reminder you don’t want to miss.
 
-## My apps
+| App | What it does | Download |
+| --- | --- | --- |
+| **Alghaz** | Solve Arabic word puzzles by arranging letters. | [App Store](https://apps.apple.com/app/id6772772676) |
+| **Luna** | Kids practice English letters, sounds and words through short activities. | [App Store](https://apps.apple.com/app/id6763842213) · [Google Play](https://play.google.com/store/apps/details?id=com.ahmedalemadi.luna_app) |
+| **MedAdmin** | Set medication reminders and keep track of doses. | [App Store](https://apps.apple.com/app/id6806922363) |
 
-| App | What it does |
-| --- | --- |
-| **Alghaz** | An Arabic word game where players solve clues by arranging letters. |
-| **Luna** | Short, guided activities that help children learn English letters, sounds and words. |
-| **MedAdmin** | A medication tracker for checking schedules, setting reminders and logging doses. |
-
-## How I work
-
-I use **Codex and Claude** to research ideas, build prototypes and test changes. I start with a specific question about the experience. Can a child find the next activity without help? Does a confirmation still fit when the text is larger? Can someone understand a reminder at a glance?
-
-I build with **Flutter and Dart** for mobile apps and **JavaScript and Capacitor** for web-based mobile interfaces.
+I use **Codex and Claude** to explore ideas and test changes. I build with **Flutter, Dart, JavaScript and Capacitor**, and I care about how each screen feels in both Arabic and English.
